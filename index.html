@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetLink</title>
+    <link
+      rel="shortcut icon"
+      href="dist/img/logoPetlink.png"
+      type="image/x-icon"
+    />
+    <link href="dist/app.css" rel="stylesheet" />
+  </head>
+
+  <body class="bg-slate-200">
+    <!-- navbar -->
+    <header class="bg-white shadow-md fixed w-full top-0 z-99">
+      <nav
+        class="container mx-auto px-5 py-2 flex items-center justify-between"
+      >
+        <div class="container navbar-start">
+          <a href="/" class="flex items-center gap-1">
+            <img
+              src="dist/img/logoPetlink.png"
+              alt="PetLink Logo"
+              style="height: 70px; width: auto"
+            />
+            <span class="font-bold" style="font-size: 30px; color: #157abf"
+              >PetLink</span
+            >
+          </a>
+        </div>
+
+        <div class="navbar-center hidden lg:flex">
+          <ul class="menu menu-horizontal px-1">
+            <li>
+              <a
+                href="/"
+                class="font-bold text-base transition duration-300 ease-in-out hover:border-b-2 
+                hover:border-primary focus:border-b-2 focus:border-primary hover:bg-transparent 
+                focus:bg-transparent"
+                style="color: black; font-weight: 600"
+              >
+                Home
+              </a>
+            </li>
+            <li>
+              <a
+                href="#service"
+                class="font-bold text-base transition duration-300 ease-in-out hover:border-b-2 
+                hover:border-primary focus:border-b-2 focus:border-primary hover:bg-transparent 
+                focus:bg-transparent"
+                style="color: black; font-weight: 600"
+              >
+                Service
+              </a>
+            </li>
+            <li>
+              <a
+                href="#aboutus"
+                class="font-bold text-base transition duration-300 ease-in-out hover:border-b-2 
+                hover:border-primary focus:border-b-2 focus:border-primary hover:bg-transparent 
+                focus:bg-transparent"
+                style="color: black; font-weight: 600"
+              >
+                About Us
+              </a>
+            </li>
+            <li>
+              <a
+                href="#contact"
+                class="font-bold text-base transition duration-300 ease-in-out hover:border-b-2 
+                hover:border-primary focus:border-b-2 focus:border-primary hover:bg-transparent 
+                focus:bg-transparent"
+                style="color: black; font-weight: 600"
+              >
+                Contact
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="navbar-end flex items-center justify-end" style="gap: 7px">
+          <!-- msg -->
+          <div class="msg">
+            <a href="msg.html" class="flex items-center gap-1">
+              <img
+                src="dist/svg/msg.svg"
+                alt="PetLink Logo"
+                style="height: 28px; width: auto"
+              />
+            </a>
+          </div>
+
+          <!-- bookmark -->
+          <div class="bokkmark">
+            <a href="bookmark.html" class="flex items-center gap-1">
+              <img
+                src="dist/svg/bookmark.svg"
+                alt="PetLink Logo"
+                style="height: 28px; width: auto"
+              />
+            </a>
+          </div>
+
+          <!-- notif -->
+          <div class="notification">
+            <a href="notification.html" class="flex items-center gap-1">
+              <img
+                src="dist/svg/notif.svg"
+                alt="PetLink Logo"
+                style="height: 28px; width: auto"
+              />
+            </a>
+          </div>
+
+          <!-- Profile-->
+          <div class="dropdown dropdown-end">
+            <div
+              tabindex="0"
+              role="button"
+              class="btn btn-ghost btn-circle avatar"
+            >
+              <div class="w-10 rounded-full">
+                <img
+                  alt="profile"
+                  src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
+                  class="h-10 w-10 object-cover"
+                  style="height: 40px; width: auto"
+                />
+              </div>
+            </div>
+            <ul
+              tabindex="0"
+              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow"
+            >
+              <li><a href="login.html">Login</a></li>
+              <li><a href="register.html">Register</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- end navbar -->
+
+    <!-- hero -->
+    <div
+      class="container hero min-h-screen w-full"
+      style="
+        background-image: url(dist/img/banner.png);
+        background-size: cover;
+        background-position: center;
+      "
+    >
+      <div class="text-neutral-content items-center w-full">
+        <div class="max-w-md ml-10 justify-center lg:ml-20">
+          <h1 class="mb-5 text-5xl font-bold text-black" style="color: black">
+            HI WELCOME!
+          </h1>
+          <p
+            class="mb-5 text-xl text-black"
+            style="color: black; font-weight: 600"
+          >
+            Find your perfect pet sitter: best service, verified peace of mind
+          </p>
+          <a href="service.html"
+            class="btn font-semibold border-0 py-3 px-8 rounded-sm hover:bg-pink-400 
+            transition duration-300 ease-in-out text-slate-100"
+            style="background-color: #157abf"
+          >
+            Find a Sitter Now
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- end hero -->
+
+    <!-- service -->
+    <section id="service">
+      <div class="container">
+        <div class="section-header">
+          <div class="wrapper flex items-center justify-center mt-20">
+            <div class="flex items-center justify-center gap-4">
+              <img
+                src="dist/img/lineTittle.png"
+                alt="line decoration"
+                style="
+                  width: 50px;
+                  height: 5px;
+                  margin-right: 10px;
+                  margin-top: 10px;
+                "
+              />
+              <h1 class="text-center font-bold text-5xl" style="color: #157abf">
+                Service
+              </h1>
+              <img
+                src="dist/img/lineTittle.png"
+                alt="line decoration"
+                style="
+                  width: 50px;
+                  height: 5px;
+                  margin-left: 10px;
+                  margin-top: 10px;
+                "
+              />
+            </div>
+          </div>
+          <p
+            class="text-center text-xl mt-1 text-black"
+            style="font-family: Poppins; color: black"
+          >
+            Trusted service for your pet
+          </p>
+        </div>
+
+        <div
+          class="container service-grid"
+          style="
+            padding: 50px;
+            margin: 40px 0px;
+            background-color: #157abf;
+            border-radius: 30px;
+          "
+        >
+          <div class="wrapper mx-10 flex items-center justify-center gap-4">
+            <!-- card service 1 -->
+            <a
+              href="#"
+              class="card bg-white shadow-lg hover:shadow-xl"
+              style="
+                width: 250px;
+                margin-right: 20px;
+                padding: 30px;
+                border-radius: 30px;
+                text-decoration: none;
+                transition: transform 0.3s ease-in-out,
+                  box-shadow 0.3s ease-in-out;
+              "
+              onmouseover="this.style.transform='translateY(-8px)'; this.style.
+              boxShadow='0 25px 50px -12px rgba(0, 0, 0, 0.25)';"
+              onmouseout="this.style.transform='translateY(0)'; 
+              this.style.boxShadow='0 10px 15px -3px rgba(0, 0, 0, 0.1)';"
+            >
+              <div class="card-body">
+                <!-- Image -->
+                <div class="flex justify-center mb-4">
+                  <img
+                    src="dist/img/iconPetSitting.png"
+                    alt="Pet Sitting Icon"
+                    class="object-contain"
+                    style="width: 100px; height: 100px"
+                  />
+                </div>
+
+                <!-- Title -->
+                <h2
+                  class="card-title text-center font-semibold text-lg break-words w-full"
+                  style="font-family: Poppins; line-height: 1.4; color: black"
+                >
+                  Sitting & Boarding
+                </h2>
+              </div>
+            </a>
+            <!-- card service 2 -->
+            <a
+              href="#"
+              class="card bg-white shadow-lg hover:shadow-xl"
+              style="
+                width: 250px;
+                margin-right: 20px;
+                padding: 30px;
+                border-radius: 30px;
+                text-decoration: none;
+                transition: transform 0.3s ease-in-out,
+                  box-shadow 0.3s ease-in-out;
+              "
+              onmouseover="this.style.transform='translateY(-8px)'; 
+              this.style.boxShadow='0 25px 50px -12px rgba(0, 0, 0, 0.25)';"
+              onmouseout="this.style.transform='translateY(0)'; 
+              this.style.boxShadow='0 10px 15px -3px rgba(0, 0, 0, 0.1)';"
+            >
+              <div class="card-body">
+                <!-- Image -->
+                <div class="flex justify-center mb-4">
+                  <img
+                    src="dist/img/iconPetGrooming.png"
+                    alt="Pet Sitting Icon"
+                    class="object-contain"
+                    style="width: 100px; height: 100px"
+                  />
+                </div>
+
+                <!-- Title -->
+                <h2
+                  class="card-title text-center font-semibold text-lg break-words w-full"
+                  style="font-family: Poppins; line-height: 1.4; color: black"
+                >
+                  Pet Grooming
+                </h2>
+              </div>
+            </a>
+            <!-- card service 3 -->
+            <a
+              href="#"
+              class="card bg-white shadow-lg hover:shadow-xl"
+              style="
+                width: 250px;
+                margin-right: 20px;
+                padding: 30px;
+                border-radius: 30px;
+                text-decoration: none;
+                transition: transform 0.3s ease-in-out,
+                  box-shadow 0.3s ease-in-out;
+              "
+              onmouseover="this.style.transform='translateY(-8px)'; 
+              this.style.boxShadow='0 25px 50px -12px rgba(0, 0, 0, 0.25)';"
+              onmouseout="this.style.transform='translateY(0)'; 
+              this.style.boxShadow='0 10px 15px -3px rgba(0, 0, 0, 0.1)';"
+            >
+              <div class="card-body">
+                <!-- Image -->
+                <div class="flex justify-center mb-4">
+                  <img
+                    src="dist/img/iconDogWalking.png"
+                    alt="Pet Sitting Icon"
+                    class="object-contain"
+                    style="width: 100px; height: 100px"
+                  />
+                </div>
+
+                <!-- Title -->
+                <h2
+                  class="card-title text-center font-semibold text-lg break-words w-full"
+                  style="font-family: Poppins; line-height: 1.4; color: black"
+                >
+                  Dog Walking
+                </h2>
+              </div>
+            </a>
+            <!-- card service 4 -->
+            <a
+              href="#"
+              class="card bg-white shadow-lg hover:shadow-xl"
+              style="
+                width: 250px;
+                margin-right: 20px;
+                padding: 30px;
+                border-radius: 30px;
+                text-decoration: none;
+                transition: transform 0.3s ease-in-out,
+                  box-shadow 0.3s ease-in-out;
+              "
+              onmouseover="this.style.transform='translateY(-8px)'; 
+              this.style.boxShadow='0 25px 50px -12px rgba(0, 0, 0, 0.25)';"
+              onmouseout="this.style.transform='translateY(0)'; 
+              this.style.boxShadow='0 10px 15px -3px rgba(0, 0, 0, 0.1)';"
+            >
+              <div class="card-body">
+                <!-- Image -->
+                <div class="flex justify-center mb-4">
+                  <img
+                    src="dist/img/iconLost.png"
+                    alt="Pet Sitting Icon"
+                    class="object-contain"
+                    style="width: 100px; height: 100px"
+                  />
+                </div>
+
+                <!-- Title -->
+                <h2
+                  class="card-title text-center font-semibold text-lg break-words w-full"
+                  style="font-family: Poppins; line-height: 1.4; color: black"
+                >
+                  Lost & Found Pets
+                </h2>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end service  -->
+
+    <!-- about -->
+    <section id="aboutUs">
+      <div class="container">
+        <div class="section-header">
+          <div class="wrapper flex items-center justify-center mt-20">
+            <div class="flex items-center justify-center gap-4">
+              <img
+                src="dist/img/lineTittle.png"
+                alt="line decoration"
+                style="
+                  width: 50px;
+                  height: 5px;
+                  margin-right: 10px;
+                  margin-top: 10px;
+                "
+              />
+              <h1 class="text-center font-bold text-5xl" style="color: #157abf">
+                About Us
+              </h1>
+              <img
+                src="dist/img/lineTittle.png"
+                alt="line decoration"
+                style="
+                  width: 50px;
+                  height: 5px;
+                  margin-left: 10px;
+                  margin-top: 10px;
+                "
+              />
+            </div>
+          </div>
+          <p
+            class="text-center text-xl mt-1 text-black"
+            style="font-family: Poppins; color: black"
+          >
+            Learn more about our mission
+          </p>
+        </div>
+
+        <div class="container service-grid">
+          <div class="flex">
+            <img
+              src="dist/img/logoPetlink.png"
+              alt=""
+              class="max-w-sm rounded-lg shadow-2xl"
+            />
+            <div class="about-content mt-24">
+              <h1
+                class="text-5xl font-medium"
+                style="color: black; font-family: Poppins"
+              >
+                PetLink
+              </h1>
+              <p
+                class="text-xl font-normal"
+                style="margin: 15px 0px; color: black; font-family: Poppins"
+              >
+                PetLink offers a trusted community platform for the care and
+                protection of your beloved pets. We connect you with verified
+                foster carers, eliminating any doubts about credibility.
+                Additionally, we serve as a central database for lost and found
+                pets, ensuring information is centralized and easily accessible.
+              </p>
+              <a href="about.html"
+                class="btn"
+                style="background-color: #157abf; border: none; color: white"
+              >
+                View More
+            </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- end about  -->
+
+    <!-- contact -->
+    <section id="contact" style="margin-bottom: 90px">
+      <div class="container">
+        <div class="section-header">
+          <div class="wrapper flex items-center justify-center mt-20">
+            <div class="flex items-center justify-center gap-4">
+              <img
+                src="dist/img/lineTittle.png"
+                alt="line decoration"
+                style="
+                  width: 50px;
+                  height: 5px;
+                  margin-right: 10px;
+                  margin-top: 10px;
+                "
+              />
+              <h1 class="text-center font-bold text-5xl" style="color: #157abf">
+                Contact
+              </h1>
+              <img
+                src="dist/img/lineTittle.png"
+                alt="line decoration"
+                style="
+                  width: 50px;
+                  height: 5px;
+                  margin-left: 10px;
+                  margin-top: 10px;
+                "
+              />
+            </div>
+          </div>
+          <p
+            class="text-center text-xl mt-1 text-black"
+            style="font-family: Poppins; color: black"
+          >
+           We're here to help.
+          </p>
+        </div>
+
+        <div
+          class="hero min-h-screen w-full"
+          style="background-image: url(dist/img/bg-contact.png)"
+        >
+          <div
+            style="
+              position: relative;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              min-height: 500px;
+            "
+          >
+            <!-- Form -->
+            <div style="width: 700px">
+              <form
+                class="bg-white"
+                style="
+                  border-radius: 0.375rem;
+                  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+                  width: 100%;
+                  padding: 40px;
+                  padding-left: 120px;
+                  margin-left: 100px;
+                "
+              >
+                <h1
+                  style="
+                    color: #157abf;
+                    font-size: 30px;
+                    margin-bottom: 5px;
+                    font-weight: bold;
+                  "
+                >
+                  Get in Touch
+                </h1>
+                <p
+                  style="
+                    color: #1e293b;
+                    font-size: 0.875rem;
+                    font-weight: bold;
+                    margin-bottom: 40px;
+                  "
+                >
+                  Feel free to drop us a line below!
+                </p>
+                <div style="margin-bottom: 1rem">
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    class="w-full"
+                    style="
+                      background-color: white;
+                      border: 1px solid #1e293b;
+                      padding: 0.5rem;
+                      border-radius: 0.375rem;
+                    "
+                    placeholder="Your Name"
+                  />
+                </div>
+
+                <div style="margin-bottom: 1rem">
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="w-full"
+                    style="
+                      background-color: white;
+                      border: 1px solid #1e293b;
+                      padding: 0.5rem;
+                      border-radius: 0.375rem;
+                    "
+                    placeholder="Your Email"
+                  />
+                </div>
+
+                <div style="margin-bottom: 1rem">
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    class="w-full"
+                    style="
+                      background-color: white;
+                      border: 1px solid #1e293b;
+                      padding: 0.5rem;
+                      border-radius: 0.375rem;
+                    "
+                    placeholder="Your Message"
+                  ></textarea>
+                </div>
+
+                <div style="display: flex; justify-content: flex-end">
+                  <button
+                    type="submit"
+                    style="
+                      background-color: #157abf;
+                      color: white;
+                      font-weight: 600;
+                      font-size: 1rem;
+                      padding: 0.75rem 2rem;
+                      border-radius: 0.375rem;
+                      border: none;
+                      cursor: pointer;
+                      transition: all 0.3s ease-in-out;
+                    "
+                    onmouseover="this.style.opacity='0.75'; 
+                    this.style.boxShadow='0 10px 15px -3px rgba(0, 0, 0, 0.1)'"
+                    onmouseout="this.style.opacity='1'; 
+                    this.style.boxShadow='none'"
+                  >
+                    Send
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Contact Us -->
+            <div
+              style="
+                position: absolute;
+                right: 75%;
+                top: 40%;
+                width: 350px;
+                padding: 30px 20px;
+                background-color: #87badc;
+                border-radius: 0.375rem;
+                box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+                transform: translateY(-50%);
+                z-index: 10;
+              "
+            >
+              <h1
+                style="
+                  font-weight: bold;
+                  text-align: center;
+                  color: white;
+                  font-size: 30px;
+                  margin-bottom: 30px;
+                "
+              >
+                Contact Us
+              </h1>
+              <div>
+                <div style="display: flex; margin-bottom: 20px">
+                  <img
+                    src="dist/svg/location.svg"
+                    alt=""
+                    style="width: 30px; height: 30px; margin-right: 10px"
+                  />
+                  <p style="font-weight: 600; color: #e9e8e8">
+                    Bekasi City, Indonesia
+                  </p>
+                </div>
+                <div style="display: flex; margin-bottom: 20px">
+                  <img
+                    src="dist/svg/email.svg"
+                    alt=""
+                    style="width: 30px; height: 30px; margin-right: 10px"
+                  />
+                  <p style="font-weight: 600; color: #e9e8e8">
+                    petlink@gmail.com
+                  </p>
+                </div>
+                <div style="display: flex">
+                  <img
+                    src="dist/svg/phone.svg"
+                    alt=""
+                    style="width: 30px; height: 30px; margin-right: 10px"
+                  />
+                  <p style="font-weight: 600; color: #e9e8e8">+628881234567</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- end contact  -->
+
+    <!-- footer -->
+
+    <footer
+      class="bg-white shadow-md w-full"
+      style="color: black; padding: 20px"
+    >
+      <p class="text-center font-semibold" style="opacity: 50%">
+        &copy CopyRight 2025 By PetLink
+      </p>
+    </footer>
+
+    <!-- end footer -->
+  </body>
+</html>
